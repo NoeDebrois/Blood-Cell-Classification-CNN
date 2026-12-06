@@ -35,8 +35,12 @@ wrong ([`Official Notebooks/GRAD_CAM.ipynb`](Official%20Notebooks/GRAD_CAM.ipynb
 
 ## Results
 
-These scores are on our own held-out stratified test split of the cleaned data: 2,391 images, never used for training.
-The final course ranking was computed on Kaggle, on a separate hidden test set that we never had access to.
+**Final score: 0.88 accuracy on the hidden Kaggle test set**, with a stacked ensemble of InceptionResNetV2,
+EfficientNetV2-B3 and MobileNetV3. The course ranking was computed on that test set, which we never had access to.
+
+The scores below are on our own held-out stratified test split of the cleaned data: 2,391 images, never used for
+training. They are much higher than on Kaggle, which suggests the hidden test images differ from the training
+distribution.
 
 | Model | Test accuracy | Macro F1 |
 |---|---|---|
